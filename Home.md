@@ -4,4 +4,4 @@ The Build team is responsible for the overall product build process, automating 
 
 ## Resources
 
-  * [Build Server Setup](https://github.com/gamegineer/build/wiki/Build-Server-Setup)
+* [Build Server Setup](https://github.com/gamegineer/build/wiki/Build-Server-Setup)
