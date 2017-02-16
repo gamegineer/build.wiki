@@ -86,15 +86,11 @@ You must configure Jenkins to use the following tools:
 
 ##### Java SE JDK
 
-Add a JDK installation for Java SE Development Kit 8u60 to be installed automatically from java.sun.com.
-
-##### Ant
-
-Add an Ant installation for Ant 1.9.6 to be installed automatically from Apache.
+Add a JDK installation for Java SE Development Kit 8u121 to be installed automatically from java.sun.com.
 
 ##### Maven
 
-Add a Maven installation for Maven 3.3.3 to be installed automatically from Apache.
+Add a Maven installation for Maven 3.3.9 to be installed automatically from Apache.
 
 #### Plugins
 
@@ -102,11 +98,11 @@ You must configure Jenkins to use the following plugins:
 
 ##### Git
 
-Install Git plugin 2.4.0 or later. Configure it to use the Git client you installed above.
+Install Git plugin 2.4.4 or later. Configure it to use the Git client you installed above.
 
 ##### JaCoCo
 
-Install JaCoCo plugin 2.0.0 or later.
+Install JaCoCo plugin 2.0.1 or later.
 
 ##### Xvfb
 
